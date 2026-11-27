@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bolos,Doces,Salgados</title>
+</head>
+<div id="ceu-estrelado"></div>
+
+<body>
+  <h1>Bolos,Doces e Salgados</h1>
+<div>
+    <section>
+        <h2>Bolos<h2>
+
+<img src="./assets/img/imagem1.jpg" alt="Sabores de bolos ">
+
+        
+       
+    </section>
+
+</div></body>
+</html>
+
+    <section>
+        <h3>Tortas</h3>
+           <h4><img src="assets/img/images 2.jpg" alt=""
+            
+
+        
+       
+    </section>
+<body>
+    <section id="vitrine">
+  <h2>Catálogo de Produtos</h2>
+  
+  <div class="grade-produtos">
+    <!-- Produto 1 BOLO-->
+    <div class="card-produto">
+      <img src="img/foto1.jpg" alt="Produto 1">
+      <h3>Produto BOLO</h3>
+      <p class="preco">R$ 45,00</p>
+      <button onclick="adicionarCarrinho('Produto Exemplo 1', 45.00)">+ Adicionar ao Carrinho</button>
+    </div>
+
+    <!-- Produto 2  TORTA-->
+    <div class="card-produto">
+      <img src="img/foto2.jpg" alt="Produto 2">
+      <h3>Produto TORTA</h3>
+      <p class="preco">R$ 80,00</p>
+      <button onclick="adicionarCarrinho('Produto Exemplo 2', 80.00)">+ Adicionar ao Carrinho</button>
+    </div>
+  </div>
+</section>
+
+<!-- Caixa do Carrinho -->
+<section id="carrinho">
+  <h2>Seu Carrinho</h2>
+  <ul id="lista-carrinho">
+    <li>Seu carrinho está vazio.</li>
+  </ul>
+  <p class="total">Total: R$ <span id="valor-total">0,00</span></p>
+  
+  <button onclick="finalizarPedido()" class="btn-finalizar">5511965712795</button>
+  <button onclick="limparCarrinho()" class="btn-limpar">Limpar</button>
+</section>
+               
+<form action="#" method="post">
+    <!--campo nome-->
+    <div>
+        <label for="Nome">Nome:</label>
+        <input type="text" id="nome"name="nome" maxlength="50" placeholder="digite seu nome" required>
+    </div>
+
+
+ <!--campo email-->
+    <div>
+        <label for="email">email:</label>
+        <input type="text" id="email"name="email" maxlength="50" placeholder="digite seu email" required>
+    </div>
+
+
+
+     <!--campo telefone-->
+    <div>
+        <label for="telefone">telefone:</label>
+        <input type="text" id="telefone"name="telefone" maxlength="12" placeholder="(00) 00000-00000" required>
+    </div>
+<div>
+    <label for="mensagem">mensagem:</label>
+    <textarea id="mensagem" name="mensagem" maxlength="500" rows="5" placeholder="digite sua mensagem aqui..."required></textarea>
+</div>
+<button type="submit">enviar mensagem</button>
+</form>
+</body><script>
+  const ceu = document.getElementById('ceu-estrelado');
+  const quantidade = 60;
+
+  for (let i = 0; i < quantidade; i++) {
+    const estrela = document.createElement('span');
+    estrela.className = 'estrela';
+    estrela.textContent = i % 2 === 0 ? '★' : '✦';
+
+    estrela.style.left = Math.random() * 100 + 'vw';
+    estrela.style.top = Math.random() * 100 + 'vh';
+    estrela.style.fontSize = (Math.random() * 14 + 8) + 'px';
+    estrela.style.animationDuration = (Math.random() * 2 + 1) + 's';
+    estrela.style.animationDelay = (Math.random() * 2) + 's';
+
+    ceu.appendChild(estrela);
+  }
+</script>
